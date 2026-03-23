@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Scaffolding Rental</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+background:#f4f6f9;
+font-family:Segoe UI, sans-serif;
+color:#333;
+}
+
+/* TITLE STYLE */
+
+.title-box{
+border-left:5px solid #ff7a00;
+padding-left:12px;
+margin-bottom:15px;
+}
+
+.title-box h2{
+color:#1f3c88;
+font-weight:700;
+}
+
+/* LIST STYLE */
+
+.feature-list{
+list-style:none;
+padding:0;
+}
+
+.feature-list li{
+margin-bottom:10px;
+font-size:15px;
+}
+
+.feature-list i{
+color:#ff7a00;
+margin-right:8px;
+}
+
+/* TABLE */
+
+.price-table{
+border-radius:6px;
+overflow:hidden;
+}
+
+.price-table th{
+background:#1f3c88;
+color:white;
+}
+
+.price-table td:last-child{
+color:#ff7a00;
+font-weight:600;
+}
+
+/* IMAGE CARD */
+
+.image-card{
+padding:10px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+display:inline-block;
+background:white;
+}
+
+.image-card img{
+width:320px;
+height:auto;
+border-radius:8px;
+}
+
+/* CLOSE BUTTON EFFECT */
+
+.close-btn{
+position:absolute;
+top:20px;
+right:30px;
+
+width:40px;
+height:40px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+background:white;
+border-radius:50%;
+
+font-size:18px;
+color:#333;
+
+text-decoration:none;
+
+box-shadow:0 4px 12px rgba(0,0,0,0.15);
+
+transition:all 0.3s ease;
+}
+
+.close-btn:hover{
+background:#ff7a00;
+color:white;
+transform:rotate(90deg) scale(1.1);
+box-shadow:0 6px 18px rgba(0,0,0,0.25);
+}
+
+/* BUTTON */
+
+.quote-btn{
+background:#1f3c88;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+margin-top:10px;
+font-weight:500;
+transition:0.3s;
+}
+
+.quote-btn:hover{
+background:#ff7a00;
+transform:translateY(-2px);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container mt-5 position-relative">
+
+<a href="../services.html" class="close-btn">
+<i class="fas fa-times"></i>
+</a>
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<div class="title-box">
+<h2>Scaffolding Rental</h2>
+</div>
+
+<p>
+Our scaffolding rental service provides flexible and cost-effective solutions for construction projects,
+maintenance work, and industrial applications. We provide durable scaffolding systems suitable for
+short-term and long-term projects.
+</p>
+
+<h4>Available Types</h4>
+
+<ul class="feature-list">
+
+<li><i class="fas fa-check-circle"></i> Frame Scaffolding</li>
+<li><i class="fas fa-check-circle"></i> Cuplock Scaffolding</li>
+<li><i class="fas fa-check-circle"></i> Mobile Tower Scaffolding</li>
+<li><i class="fas fa-check-circle"></i> Suspended Scaffolding</li>
+<li><i class="fas fa-check-circle"></i> Aluminum Scaffolding</li>
+
+</ul>
+
+<h4 class="mt-4">Pricing</h4>
+
+<table class="table price-table">
+
+<tr>
+<th>Type</th>
+<th>Price</th>
+</tr>
+
+<tr>
+<td>Basic Frame</td>
+<td>₹800 / Day</td>
+</tr>
+
+<tr>
+<td>Mobile Tower</td>
+<td>₹5000 / Week</td>
+</tr>
+
+<tr>
+<td>Long Term Rental</td>
+<td>₹15000 / Month</td>
+</tr>
+
+</table>
+
+<button class="quote-btn">
+Request Quote
+</button>
+
+</div>
+
+<div class="col-lg-6 text-center">
+
+<div class="image-card">
+<img src="../images/rental.jpeg">
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
